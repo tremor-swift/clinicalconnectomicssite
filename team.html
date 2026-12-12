@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Team, Clinical Connectomics Lab</title>
+<meta name="claude:search" content="Team page of a university research lab website. It introduces the principal investigator with a biography, training and funding, then current lab members and associated faculty as cards with initials and short descriptions. Like an academic lab people page.">
+<meta name="description" content="Meet the Clinical Connectomics Lab team at the University of Florida.">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>try{var t=localStorage.getItem("ccl-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+<script src="js/data.js" defer></script>
+<script src="js/site.js" defer></script>
+</head>
+<body data-page="team">
+
+<header id="site-header" class="site-head"></header>
+
+<section class="page-top">
+  <svg class="deco" data-net="5" data-pulse="5" viewBox="0 0 500 400" aria-hidden="true"></svg>
+  <div class="wrap">
+    <h1>Team</h1>
+    <p class="lede">Clinicians, scientists and students working on the same question from different angles.</p>
+  </div>
+</section>
+
+<!-- principal investigator -->
+<style>
+.pi { display: grid; grid-template-columns: 280px minmax(0,1fr); gap: clamp(28px, 5vw, 64px); align-items: start; }
+.pi-photo { aspect-ratio: 4/5; border-radius: 20px; background: linear-gradient(160deg, var(--cyan), var(--indigo)); display: grid; place-items: center; color: #F4F3EE; font: 700 64px var(--head); }
+.pi-card { margin-top: 16px; display: grid; gap: 6px; font-size: 16px; }
+.pi h2 { margin-bottom: 4px; }
+.pi .role { font-size: 18px; margin-bottom: 20px; }
+.facts { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 24px; margin-top: 28px; }
+.facts h3 { font-size: 18px; }
+.facts ul { margin: 0; padding-left: 1.1em; }
+.facts li { margin-bottom: 6px; }
+@media (max-width: 820px) { .pi { grid-template-columns: 1fr; } .pi-photo { max-width: 240px; } .facts { grid-template-columns: 1fr; } }
+</style>
+<section class="band">
+  <div class="wrap pi">
+    <div>
+      <!-- Photo comes from LAB.photos.pi in js/data.js; initials show until then -->
+      <div class="pi-photo" data-photo="pi" data-cls="pi-photo" data-alt="Enrique Martinez-Nunez, MD" aria-hidden="true">EM</div>
+      <div class="pi-card">
+        <a href="mailto:martineznuneza@ufl.edu">martineznuneza@ufl.edu</a>
+        <span>(352) 294-5400</span>
+        <a href="https://neurology.ufl.edu/profile/martinez-nunez-alfonso/">UF faculty profile</a>
+      </div>
+    </div>
+    <div>
+      <h2>A. Enrique Martinez-Nunez, MD</h2>
+      <p class="role">Principal investigator. Assistant Professor of Neurology, Movement Disorders Division, Norman Fixel Institute for Neurological Diseases.</p>
+      <p>Enrique is a physician-scientist and movement disorders neurologist. His lab uses network theory and machine learning on resting-state fMRI and diffusion MRI to predict outcomes in Parkinson's disease and other neurodegenerative disorders. He also studies how deep brain stimulation acts on brain networks in Parkinson's disease, dystonia and essential tremor.</p>
+      <p>He sees patients at the Fixel Institute, and that clinic is where most of the lab's questions begin.</p>
+      <div class="facts">
+        <div>
+          <h3>Training</h3>
+          <ul>
+            <li>MD, Universidad Autónoma de Baja California, Tijuana</li>
+            <li>Neurology residency, Henry Ford Hospital, Detroit</li>
+            <li>Movement disorders fellowship, Fixel Institute, University of Florida</li>
+            <li>Board certified in neurology, American Board of Psychiatry and Neurology</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Outside the lab</h3>
+          <p>Plays baroque and romantic repertoire on classical guitar, reads widely, and plays chess. All three involve networks if you squint.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band paper">
+  <div class="wrap">
+    <h2>Lab members</h2>
+    <p class="note">Names and photos are placeholders until members are added.</p>
+    <div class="people" id="members" style="margin-top:20px"></div>
+  </div>
+</section>
+
+<style>.fac .person { background: var(--bg); }</style>
+<section class="band">
+  <div class="wrap">
+    <h2>Associated faculty</h2>
+    <p class="lede">Close collaborators and mentors at the University of Florida.</p>
+    <div class="people" id="faculty" style="margin-top:20px"></div>
+  </div>
+</section>
+
+<section class="band cta-lite" style="background:var(--yellow);color:var(--indigo)">
+  <div class="wrap" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px">
+    <h2 style="margin:0">Want to see your name here?</h2>
+    <a class="btn" href="join.html" style="background:var(--indigo);color:#F4F3EE">Join the lab</a>
+  </div>
+</section>
+
+<footer id="site-footer" class="site-foot"></footer>
+</body>
+</html>

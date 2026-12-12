@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Campus, Clinical Connectomics Lab</title>
+<meta name="claude:search" content="Campus page of a university research lab website. Three illustrated sections introduce the university, the neurological institute where patients are seen, and the brain institute with research MRI scanners, each with a short description and link, plus an address. Like an academic lab location page.">
+<meta name="description" content="Where the Clinical Connectomics Lab works: the University of Florida, the Norman Fixel Institute for Neurological Diseases, and the McKnight Brain Institute.">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>try{var t=localStorage.getItem("ccl-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+<script src="js/data.js" defer></script>
+<script src="js/site.js" defer></script>
+</head>
+<body data-page="campus">
+
+<header id="site-header" class="site-head"></header>
+
+<section class="page-top">
+  <svg class="deco" data-net="31" data-pulse="5" viewBox="0 0 500 400" aria-hidden="true"></svg>
+  <div class="wrap">
+    <h1>Campus</h1>
+    <p class="lede">We work across three connected places in Gainesville, Florida: a large research university, a clinic built around patients, and a home for brain imaging.</p>
+  </div>
+</section>
+
+<style>
+.place-row { display: grid; grid-template-columns: minmax(0,1.1fr) minmax(0,1fr); gap: clamp(28px, 5vw, 72px); align-items: center; }
+.place-row.flip > svg, .place-row.flip > img { order: 2; }
+.scene { width: 100%; height: auto; border-radius: 22px; display: block; }
+.place-row h2 { margin-bottom: 12px; }
+.facts-row { display: flex; flex-wrap: wrap; gap: 10px 24px; margin: 6px 0 20px; font-size: 16px; color: var(--muted); }
+@media (max-width: 860px) { .place-row { grid-template-columns: 1fr; } .place-row.flip > svg, .place-row.flip > img { order: 0; } }
+</style>
+
+<section class="band" id="uf">
+  <div class="wrap">
+    <p class="note photo-note" style="margin-bottom:24px">Drawings stand in for photos until we add our own.</p>
+    <div class="place-row">
+      <svg class="scene" data-photo="uf" data-cls="scene" data-alt="University of Florida campus" viewBox="0 0 480 320" aria-hidden="true">
+        <defs><linearGradient id="sky1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#458BD9"/><stop offset="1" stop-color="#A9CBF0"/></linearGradient></defs>
+        <rect width="480" height="320" fill="url(#sky1)"/>
+        <circle cx="380" cy="72" r="34" fill="#EBB10B"/>
+        <rect x="0" y="262" width="480" height="58" fill="#466A34"/>
+        <rect x="0" y="262" width="480" height="10" fill="#5C8446"/>
+        <rect x="30" y="196" width="150" height="66" fill="#3A3D80"/>
+        <rect x="300" y="186" width="160" height="76" fill="#3A3D80"/>
+        <g fill="#A9CBF0" opacity=".8"><rect x="44" y="210" width="16" height="22"/><rect x="72" y="210" width="16" height="22"/><rect x="128" y="210" width="16" height="22"/><rect x="156" y="210" width="16" height="22"/>
+          <rect x="316" y="200" width="16" height="22"/><rect x="344" y="200" width="16" height="22"/><rect x="400" y="200" width="16" height="22"/><rect x="428" y="200" width="16" height="22"/></g>
+        <rect x="212" y="96" width="56" height="166" fill="#2C2E63"/>
+        <rect x="212" y="96" width="14" height="166" fill="#3A3D80"/>
+        <rect x="204" y="74" width="72" height="32" fill="#2C2E63"/>
+        <path d="M204 74 L240 20 L276 74 Z" fill="#2C2E63"/><path d="M204 74 L240 20 L240 74 Z" fill="#3A3D80"/>
+        <g fill="#A9CBF0"><path d="M216 104 v-18 a6 6 0 0 1 12 0 v18Z"/><path d="M234 104 v-18 a6 6 0 0 1 12 0 v18Z"/><path d="M252 104 v-18 a6 6 0 0 1 12 0 v18Z"/></g>
+        <circle cx="240" cy="128" r="13" fill="#F4F3EE"/><path d="M240 120 V128 H246" stroke="#2C2E63" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+        <ellipse cx="196" cy="246" rx="30" ry="24" fill="#466A34"/><ellipse cx="288" cy="248" rx="26" ry="20" fill="#5C8446"/>
+        <rect x="236" y="232" width="10" height="30" fill="#232552"/>
+      </svg>
+      <div>
+        <h2>University of Florida</h2>
+        <div class="facts-row"><span>Gainesville, Florida</span><span>College of Medicine, Department of Neurology</span></div>
+        <p>UF is a large public research university, and our lab sits in the College of Medicine's Movement Disorders Division. Being here puts us next to strong programs in neuroscience, biomedical engineering, applied physiology and artificial intelligence, and to HiPerGator, UF's supercomputer, for large imaging analyses.</p>
+        <a class="btn" href="https://www.ufl.edu">ufl.edu</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band paper" id="fixel">
+  <div class="wrap place-row flip">
+    <svg class="scene" data-photo="fixel" data-cls="scene" data-alt="Norman Fixel Institute for Neurological Diseases building" viewBox="0 0 480 320" aria-hidden="true">
+      <defs><linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#21789C"/><stop offset="1" stop-color="#8CC7DC"/></linearGradient></defs>
+      <rect width="480" height="320" fill="url(#sky2)"/>
+      <circle cx="96" cy="70" r="30" fill="#EBB10B"/>
+      <rect x="0" y="262" width="480" height="58" fill="#466A34"/>
+      <rect x="60" y="138" width="370" height="124" fill="#F4F3EE"/>
+      <rect x="60" y="138" width="370" height="12" fill="#DEDDE7"/>
+      <rect x="78" y="164" width="334" height="30" rx="3" fill="#21789C"/>
+      <rect x="78" y="210" width="140" height="34" rx="3" fill="#21789C"/>
+      <rect x="290" y="210" width="122" height="34" rx="3" fill="#21789C"/>
+      <g stroke="#F4F3EE" stroke-width="3"><path d="M120 164v30M162 164v30M204 164v30M246 164v30M288 164v30M330 164v30M372 164v30M120 210v34M170 210v34M332 210v34M372 210v34"/></g>
+      <rect x="226" y="200" width="56" height="62" fill="#2C2E63"/>
+      <rect x="214" y="194" width="80" height="10" fill="#3A3D80"/>
+      <g transform="translate(386 108)">
+        <line x1="0" y1="0" x2="18" y2="-14" stroke="#2C2E63" stroke-width="2"/><line x1="0" y1="0" x2="-16" y2="-12" stroke="#2C2E63" stroke-width="2"/><line x1="18" y1="-14" x2="-16" y2="-12" stroke="#2C2E63" stroke-width="2"/>
+        <circle r="6" fill="#D82424"/><circle cx="18" cy="-14" r="5" fill="#EBB10B"/><circle cx="-16" cy="-12" r="5" fill="#458BD9"/>
+      </g>
+      <ellipse cx="40" cy="236" rx="34" ry="36" fill="#466A34"/><rect x="36" y="250" width="8" height="14" fill="#2C3D22"/>
+      <ellipse cx="452" cy="240" rx="28" ry="30" fill="#5C8446"/>
+    </svg>
+    <div>
+      <h2>Norman Fixel Institute for Neurological Diseases</h2>
+      <div class="facts-row"><span>3009 SW Williston Rd, Gainesville, FL 32608</span></div>
+      <p>The Fixel Institute brings neurology, neurosurgery, psychiatry, rehabilitation and research together in one place, built on the idea that the patient sits at the center and the care team moves around them. Enrique sees patients here, and this is where most of our research questions begin: the people we care for are the people whose questions we are trying to answer.</p>
+      <a class="btn" href="https://fixel.ufhealth.org">fixel.ufhealth.org</a>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="mbi">
+  <div class="wrap place-row">
+    <svg class="scene" data-photo="mbi" data-cls="scene" data-alt="McKnight Brain Institute" viewBox="0 0 480 320" aria-hidden="true">
+      <rect width="480" height="320" fill="#DCE7F2"/>
+      <rect y="240" width="480" height="80" fill="#B9C7D8"/>
+      <rect x="0" y="40" width="480" height="8" fill="#C7D5E4"/>
+      <rect x="196" y="96" width="210" height="170" rx="40" fill="#F7F8FC"/>
+      <rect x="196" y="96" width="210" height="170" rx="40" fill="none" stroke="#C7CDE2" stroke-width="3"/>
+      <circle cx="301" cy="178" r="62" fill="#D7DBEC"/>
+      <circle cx="301" cy="178" r="48" fill="#2C2E63"/>
+      <circle cx="301" cy="178" r="48" fill="none" stroke="#458BD9" stroke-width="4" opacity=".7"/>
+      <text x="380" y="124" text-anchor="end" font-family="Montserrat, sans-serif" font-weight="700" font-size="20" fill="#2C2E63">3T</text>
+      <rect x="60" y="188" width="250" height="18" rx="9" fill="#F7F8FC" stroke="#C7CDE2" stroke-width="2"/>
+      <rect x="90" y="206" width="16" height="52" fill="#C7CDE2"/><rect x="240" y="206" width="16" height="44" fill="#C7CDE2"/>
+      <rect x="70" y="250" width="120" height="8" rx="4" fill="#A5B3C6"/>
+      <ellipse cx="301" cy="178" rx="14" ry="12" fill="#21789C" opacity=".8"/>
+      <g transform="translate(70 92)" stroke="#2C2E63" stroke-width="2">
+        <line x1="0" y1="0" x2="34" y2="-18"/><line x1="34" y1="-18" x2="60" y2="8"/><line x1="0" y1="0" x2="60" y2="8"/>
+        <circle r="7" fill="#21789C"/><circle cx="34" cy="-18" r="6" fill="#EBB10B"/><circle cx="60" cy="8" r="7" fill="#458BD9"/>
+      </g>
+    </svg>
+    <div>
+      <h2>McKnight Brain Institute</h2>
+      <div class="facts-row"><span>University of Florida, Gainesville</span><span>Home of AMRIS</span></div>
+      <p>The McKnight Brain Institute is UF's university-wide hub for neuroscience research. It houses the Advanced Magnetic Resonance Imaging and Spectroscopy facility (AMRIS), a National MagLab site with two 3T human research scanners and high-field systems for preclinical work. For a lab built on MRI, it is an essential neighbor.</p>
+      <div class="btns" style="margin-top:0">
+        <a class="btn" href="https://mbi.ufl.edu">mbi.ufl.edu</a>
+        <a class="btn ghost" href="https://amris.mbi.ufl.edu">About AMRIS</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band deep">
+  <div class="wrap" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:center">
+    <div>
+      <h2>Visiting the lab</h2>
+      <p style="margin:0">Norman Fixel Institute for Neurological Diseases<br>3009 SW Williston Rd, Gainesville, FL 32608</p>
+    </div>
+    <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=3009+SW+Williston+Rd+Gainesville+FL+32608">Get directions</a>
+  </div>
+</section>
+
+<footer id="site-footer" class="site-foot"></footer>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Papers, Clinical Connectomics Lab</title>
+<meta name="claude:search" content="Publications page of a university lab website on brain networks and movement disorders. Papers are grouped by year with title, authors, journal and colored topic tags, and can be filtered by topic or searched. Like an academic publication list.">
+<meta name="description" content="Publications from the Clinical Connectomics Lab at the University of Florida.">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>try{var t=localStorage.getItem("ccl-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+<script src="js/data.js" defer></script>
+<script src="js/site.js" defer></script>
+</head>
+<body data-page="papers">
+
+<header id="site-header" class="site-head"></header>
+
+<section class="page-top">
+  <svg class="deco" data-net="23" data-pulse="5" viewBox="0 0 500 400" aria-hidden="true"></svg>
+  <div class="wrap">
+    <h1>Papers</h1>
+    <p class="lede">Peer-reviewed work from the lab and our collaborators. Lab members are in bold.</p>
+    <div class="btns">
+      <a class="btn" href="https://pubmed.ncbi.nlm.nih.gov/?term=Martinez-Nunez+AE">Search PubMed</a>
+      <a class="btn ghost" href="research.html">Back to research</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.tools { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 36px; }
+.tools input {
+  flex: 1 1 260px; min-height: 46px; padding: 10px 16px; border-radius: 999px;
+  border: 1.5px solid var(--line); background: var(--paper); color: var(--ink); font: 16px var(--body);
+}
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.count { margin: 0 0 24px; }
+.yr { display: grid; grid-template-columns: 120px minmax(0,1fr); gap: 24px; padding-block: 28px; border-top: 1px solid var(--line); }
+.yr h2 { font-size: 30px; color: var(--cyan); }
+@media (max-width: 640px) { .yr { grid-template-columns: 1fr; gap: 8px; } }
+</style>
+<section class="band">
+  <div class="wrap">
+    <div class="tools">
+      <label for="pub-q" class="note" style="flex-basis:100%">Search titles, authors or journals</label>
+      <input id="pub-q" type="search" placeholder="Try: deep brain stimulation" autocomplete="off">
+      <div class="chips" id="pub-chips" role="group" aria-label="Filter by topic"></div>
+    </div>
+    <p class="note count" id="pub-count" aria-live="polite"></p>
+    <div id="pubs"></div>
+  </div>
+</section>
+
+<footer id="site-footer" class="site-foot"></footer>
+</body>
+</html>

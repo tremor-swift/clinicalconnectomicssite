@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clinical Connectomics Lab</title>
+<meta name="claude:search" content="Home page of a university research lab website on brain networks and movement disorders. A deep indigo hero shows a side view of a brain drawn in line art with a colored network and a stimulation lead, followed by research themes, a featured paper, news, selected papers and a recruiting band. Similar to an academic lab homepage or research group site.">
+<meta name="description" content="The Clinical Connectomics Lab at the University of Florida studies brain networks to predict and treat Parkinson's disease and other movement disorders.">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>try{var t=localStorage.getItem("ccl-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+<script src="js/data.js" defer></script>
+<script src="js/site.js" defer></script>
+</head>
+<body data-page="home">
+
+<header id="site-header" class="site-head"></header>
+
+<!-- ============ HERO ============ -->
+<style>
+.hero { background: var(--indigo); color: #F4F3EE; overflow: hidden; }
+.hero .wrap { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.12fr); gap: 32px; align-items: center; min-height: min(80vh, 680px); padding-block: 48px; }
+.hero h1 { max-width: 18ch; }
+.hero .lede { color: #D3D5F2; }
+.hero .where { margin-top: 28px; font-size: 15px; color: #B9BCE6; }
+.brain { width: 100%; height: auto; overflow: visible; }
+.brain .br { fill: #33367A; stroke: #F4F3EE; stroke-width: 2.4; stroke-linejoin: round; }
+.brain .sul { fill: none; stroke: #F4F3EE; stroke-opacity: .3; stroke-width: 1.5; stroke-linecap: round; }
+.brain .lead { stroke: #E3E5F4; stroke-width: 6; stroke-linecap: round; }
+.brain .contact { stroke: #7F86B4; stroke-width: 7; }
+.brain .vta { fill: var(--yellow); opacity: .4; transform-box: fill-box; transform-origin: center; animation: vta 3.2s ease-in-out infinite; }
+@keyframes vta { 50% { opacity: .65; transform: scale(1.18); } }
+@media (max-width: 860px) {
+  .hero .wrap { grid-template-columns: 1fr; min-height: 0; }
+  .brain { max-width: 540px; margin-inline: auto; }
+}
+</style>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Mapping brain networks to change how movement disorders are treated</h1>
+      <p class="lede">We combine brain imaging, network science and machine learning to predict how Parkinson's disease and related disorders unfold, and to model how therapies like deep brain stimulation act on brain circuits.</p>
+      <div class="btns">
+        <a class="btn" href="research.html">See our research</a>
+        <a class="btn ghost" href="join.html">Join the lab</a>
+      </div>
+      <p class="where">Norman Fixel Institute for Neurological Diseases, University of Florida, Gainesville</p>
+    </div>
+    <svg class="brain" viewBox="0 0 600 470" data-pulse="9" role="img" aria-label="Side view of a brain in line art, with a network of colored nodes and links and a deep brain stimulation lead reaching a deep target">
+      <defs>
+        <radialGradient id="glow"><stop offset="0" stop-color="#458BD9" stop-opacity=".38"/><stop offset="1" stop-color="#458BD9" stop-opacity="0"/></radialGradient>
+      </defs>
+      <ellipse cx="320" cy="235" rx="330" ry="250" fill="url(#glow)"/>
+      <path class="br" d="M388,350 C392,380 396,414 392,456 L422,456 C422,424 426,398 438,374 C430,362 418,354 406,350 Z"/>
+      <path class="br" d="M440,332 C470,324 512,326 534,342 C556,360 552,394 526,408 C496,422 456,418 434,400 C414,384 418,350 440,332 Z"/>
+      <path class="br" d="M64,214 C66,150 112,96 180,70 C250,42 344,36 424,58 C506,82 562,150 568,232 C572,282 548,316 508,324 C484,329 460,324 438,330 C414,338 396,350 372,352 C330,358 280,360 240,352 C200,344 168,328 152,306 C144,294 146,282 160,276 C176,270 196,268 210,264 C180,262 150,268 124,268 C96,268 70,248 64,214 Z"/>
+      <path class="sul" d="M210,264 C260,246 320,236 372,232 C392,230 404,222 412,212"/>
+      <path class="sul" d="M358,52 C352,90 336,128 322,168 C314,190 306,208 300,226"/>
+      <path class="sul" d="M304,54 C296,96 280,136 266,184"/>
+      <path class="sul" d="M110,140 C160,120 220,108 280,104"/>
+      <path class="sul" d="M98,200 C150,182 210,172 262,170"/>
+      <path class="sul" d="M232,302 C292,292 352,284 412,264 C432,258 448,246 458,232"/>
+      <path class="sul" d="M384,118 C424,128 472,150 510,192"/>
+      <path class="sul" d="M522,162 C532,202 542,240 548,280"/>
+      <path class="sul" d="M446,356 C476,348 512,350 536,364"/>
+      <path class="sul" d="M442,378 C474,372 514,376 540,384"/>
+      <line class="ed" x1="120" y1="170" x2="178" y2="112"/>
+      <line class="ed" x1="120" y1="170" x2="150" y2="232"/>
+      <line class="ed" x1="120" y1="170" x2="206" y2="214"/>
+      <line class="ed" x1="178" y1="112" x2="250" y2="78"/>
+      <line class="ed" x1="178" y1="112" x2="232" y2="148"/>
+      <line class="ed" x1="178" y1="112" x2="392" y2="96"/>
+      <line class="ed" x1="250" y1="78" x2="232" y2="148"/>
+      <line class="ed" x1="250" y1="78" x2="300" y2="140"/>
+      <line class="ed" x1="250" y1="78" x2="338" y2="72"/>
+      <line class="ed" x1="232" y1="148" x2="150" y2="232"/>
+      <line class="ed" x1="232" y1="148" x2="300" y2="140"/>
+      <line class="ed" x1="232" y1="148" x2="372" y2="180"/>
+      <line class="ed" x1="232" y1="148" x2="206" y2="214"/>
+      <line class="ed" x1="150" y1="232" x2="262" y2="320"/>
+      <line class="ed" x1="150" y1="232" x2="206" y2="214"/>
+      <line class="ed" x1="300" y1="140" x2="338" y2="72"/>
+      <line class="ed" x1="300" y1="140" x2="372" y2="180"/>
+      <line class="ed" x1="338" y1="72" x2="392" y2="96"/>
+      <line class="ed" x1="392" y1="96" x2="458" y2="120"/>
+      <line class="ed" x1="392" y1="96" x2="372" y2="180"/>
+      <line class="ed" x1="458" y1="120" x2="440" y2="196"/>
+      <line class="ed" x1="458" y1="120" x2="512" y2="206"/>
+      <line class="ed" x1="372" y1="180" x2="440" y2="196"/>
+      <line class="ed" x1="372" y1="180" x2="296" y2="262"/>
+      <line class="ed" x1="440" y1="196" x2="512" y2="206"/>
+      <line class="ed" x1="440" y1="196" x2="530" y2="268"/>
+      <line class="ed" x1="440" y1="196" x2="470" y2="262"/>
+      <line class="ed" x1="512" y1="206" x2="530" y2="268"/>
+      <line class="ed" x1="512" y1="206" x2="470" y2="262"/>
+      <line class="ed" x1="530" y1="268" x2="470" y2="262"/>
+      <line class="ed" x1="530" y1="268" x2="478" y2="372"/>
+      <line class="ed" x1="530" y1="268" x2="512" y2="392"/>
+      <line class="ed" x1="470" y1="262" x2="410" y2="300"/>
+      <line class="ed" x1="410" y1="300" x2="330" y2="318"/>
+      <line class="ed" x1="410" y1="300" x2="478" y2="372"/>
+      <line class="ed" x1="410" y1="300" x2="406" y2="420"/>
+      <line class="ed" x1="330" y1="318" x2="262" y2="320"/>
+      <line class="ed" x1="330" y1="318" x2="296" y2="262"/>
+      <line class="ed" x1="262" y1="320" x2="206" y2="214"/>
+      <line class="ed" x1="262" y1="320" x2="296" y2="262"/>
+      <line class="ed" x1="206" y1="214" x2="296" y2="262"/>
+      <line class="ed" x1="478" y1="372" x2="512" y2="392"/>
+      <line class="ed" x1="478" y1="372" x2="406" y2="420"/>
+      <line class="ed" x1="512" y1="392" x2="406" y2="420"/>
+      <ellipse class="vta" cx="329.5" cy="234.7" rx="26" ry="20"/>
+      <line class="lead" x1="262" y1="-6" x2="336" y2="258"/>
+      <line class="contact" x1="321.9" y1="207.8" x2="323.8" y2="214.5"/>
+      <line class="contact" x1="325.4" y1="220.3" x2="327.3" y2="227.0"/>
+      <line class="contact" x1="328.9" y1="232.8" x2="330.8" y2="239.5"/>
+      <line class="contact" x1="332.2" y1="244.4" x2="334.1" y2="251.1"/>
+      <circle class="nd" cx="120" cy="170" r="6" fill="#21789C"/>
+      <circle class="nd" cx="178" cy="112" r="7" fill="#458BD9"/>
+      <circle class="nd" cx="250" cy="78" r="6" fill="#21789C"/>
+      <circle class="nd" cx="232" cy="148" r="9" fill="#458BD9"/>
+      <circle class="nd" cx="150" cy="232" r="6" fill="#9fa3e0"/>
+      <circle class="nd" cx="300" cy="140" r="6" fill="#21789C"/>
+      <circle class="nd" cx="338" cy="72" r="6" fill="#458BD9"/>
+      <circle class="nd" cx="392" cy="96" r="8" fill="#21789C"/>
+      <circle class="nd" cx="458" cy="120" r="6" fill="#EBB10B"/>
+      <circle class="nd" cx="372" cy="180" r="10" fill="#458BD9"/>
+      <circle class="nd" cx="440" cy="196" r="7" fill="#21789C"/>
+      <circle class="nd" cx="512" cy="206" r="6" fill="#458BD9"/>
+      <circle class="nd" cx="530" cy="268" r="7" fill="#D82424"/>
+      <circle class="nd" cx="470" cy="262" r="6" fill="#21789C"/>
+      <circle class="nd" cx="410" cy="300" r="7" fill="#458BD9"/>
+      <circle class="nd" cx="330" cy="318" r="6" fill="#21789C"/>
+      <circle class="nd" cx="262" cy="320" r="7" fill="#7FA463"/>
+      <circle class="nd" cx="206" cy="214" r="6" fill="#21789C"/>
+      <circle class="nd" cx="296" cy="262" r="8" fill="#458BD9"/>
+      <circle class="nd" cx="478" cy="372" r="6" fill="#21789C"/>
+      <circle class="nd" cx="512" cy="392" r="5" fill="#458BD9"/>
+      <circle class="nd" cx="406" cy="420" r="6" fill="#9fa3e0"/>
+    </svg>
+  </div>
+</section>
+
+<!-- ============ WHY NETWORKS ============ -->
+<style>
+.intro { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.3fr); gap: clamp(24px, 5vw, 72px); align-items: start; }
+.intro h2 { max-width: 14ch; }
+@media (max-width: 760px) { .intro { grid-template-columns: 1fr; } }
+</style>
+<section class="band">
+  <div class="wrap intro">
+    <h2>Movement disorders are network disorders</h2>
+    <div>
+      <p class="lede">Parkinson's disease, dystonia and tremor do not live in a single spot of the brain. They spread through circuits.</p>
+      <p>Using resting-state functional MRI and diffusion MRI, we map how brain regions talk to each other, follow how those connections change over time, and tie them to the symptoms people actually live with.</p>
+      <p>Our questions start in clinic: who will progress quickly, which non-motor problems are coming, and where a stimulator should go and how it should be programmed. We answer them with network theory and machine learning, tested on large shared cohorts and on patients cared for at the Fixel Institute.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RESEARCH THEMES ============ -->
+<style>
+.themes { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 20px; margin-top: 36px; }
+.theme { display: flex; flex-direction: column; gap: 10px; padding: 26px 24px; border-radius: 18px; background: var(--bg); color: var(--ink); text-decoration: none; transition: transform .15s ease; }
+.theme:hover { transform: translateY(-3px); color: var(--ink); }
+.theme svg { width: 64px; height: 64px; }
+.theme p { color: var(--muted); margin: 0; font-size: 16px; }
+.theme span { margin-top: auto; font: 600 15px var(--head); color: var(--link); }
+@media (max-width: 1040px) { .themes { grid-template-columns: repeat(2, minmax(0,1fr)); } }
+@media (max-width: 560px) { .themes { grid-template-columns: 1fr; } }
+</style>
+<section class="band paper">
+  <div class="wrap">
+    <h2>What we work on</h2>
+    <p class="lede">Four connected lines of research, from mapping the network to changing it.</p>
+    <div class="themes">
+      <a class="theme" href="research.html#connectomics">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><g fill="#21789C">
+          <rect x="4" y="4" width="16" height="16" rx="3"/><rect x="24" y="4" width="16" height="16" rx="3" opacity=".35"/><rect x="44" y="4" width="16" height="16" rx="3" opacity=".15"/>
+          <rect x="4" y="24" width="16" height="16" rx="3" opacity=".35"/><rect x="24" y="24" width="16" height="16" rx="3"/><rect x="44" y="24" width="16" height="16" rx="3" opacity=".6"/>
+          <rect x="4" y="44" width="16" height="16" rx="3" opacity=".15"/><rect x="24" y="44" width="16" height="16" rx="3" opacity=".6"/><rect x="44" y="44" width="16" height="16" rx="3"/></g></svg>
+        <h3>Clinical connectomics</h3>
+        <p>Mapping structural and functional brain networks in Parkinson's disease and related disorders.</p>
+        <span>Read more</span>
+      </a>
+      <a class="theme" href="research.html#trajectories">
+        <svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke-width="4" stroke-linecap="round">
+          <path d="M6 32 C20 32 28 30 58 10" stroke="#466A34"/><path d="M6 32 C22 32 34 34 58 36" stroke="#7FA463"/><path d="M6 32 C20 34 30 44 58 58" stroke="#466A34" opacity=".55"/><circle cx="6" cy="32" r="5" fill="#466A34" stroke="none"/></svg>
+        <h3>Disease trajectories and phenotypes</h3>
+        <p>Machine learning and deep learning that predict how the disease will progress and which phenotype a person is heading toward.</p>
+        <span>Read more</span>
+      </a>
+      <a class="theme" href="research.html#neuromodulation">
+        <svg viewBox="0 0 64 64" aria-hidden="true">
+          <ellipse cx="38" cy="46" rx="16" ry="12" fill="#D82424" opacity=".25"/><path d="M18 4 L38 46" stroke="#2C2E63" stroke-width="5" stroke-linecap="round"/>
+          <path d="M32.5 34.5 L34.5 38.7 M35.5 40.8 L37.2 44.4" stroke="#D82424" stroke-width="6"/></svg>
+        <h3>Modeling neuromodulation</h3>
+        <p>Connectomic models of deep brain stimulation: which circuits a lead engages, and which of them drive benefit.</p>
+        <span>Read more</span>
+      </a>
+      <a class="theme" href="research.html#topology">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><g stroke="#458BD9" stroke-width="2.5" opacity=".7">
+          <path d="M32 32 L10 12 M32 32 L8 38 M32 32 L22 56 M32 32 L52 10 M32 32 L56 40 M32 32 L44 56 M10 12 L8 38 M52 10 L56 40"/></g>
+          <circle cx="32" cy="32" r="9" fill="#458BD9"/><g fill="#21789C"><circle cx="10" cy="12" r="5"/><circle cx="8" cy="38" r="5"/><circle cx="22" cy="56" r="5"/><circle cx="52" cy="10" r="5"/><circle cx="56" cy="40" r="5"/><circle cx="44" cy="56" r="5" fill="#EBB10B"/></g></svg>
+        <h3>Network theory and topology</h3>
+        <p>Hubs, modules and the routes information takes, turned into measurable markers of disease.</p>
+        <span>Read more</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEATURED PAPER ============ -->
+<style>
+.feature { display: grid; grid-template-columns: minmax(0,1.05fr) minmax(0,1fr); gap: clamp(28px, 5vw, 72px); align-items: center; }
+.kicker { font: 600 16px var(--head); color: var(--yellow); margin-bottom: 12px; }
+.feature h2 { font-size: clamp(26px, 3vw, 36px); }
+.km { width: 100%; height: auto; background: rgba(255,255,255,.04); border-radius: 18px; }
+.km text { fill: #DADCF4; font: 16px var(--body); }
+.km .ax { stroke: #8D90C4; stroke-width: 1.5; fill: none; }
+@media (max-width: 860px) { .feature { grid-template-columns: 1fr; } }
+</style>
+<section class="band deep">
+  <div class="wrap feature">
+    <div>
+      <p class="kicker">Featured paper, npj Parkinson's Disease 2025</p>
+      <h2>Dream enactment early in Parkinson's points to a harder non-motor road</h2>
+      <p>Using data from 452 people in the Parkinson's Progression Markers Initiative, we found that probable REM sleep behavior disorder early in the disease comes with more frequent and more severe non-motor symptoms, and a faster path to cognitive impairment.</p>
+      <p>That makes a simple bedside question a useful early flag for who may need closer follow-up.</p>
+      <div class="btns">
+        <a class="btn" href="https://doi.org/10.1038/s41531-025-00874-8">Read the paper</a>
+        <a class="btn ghost" href="publications.html">All papers</a>
+      </div>
+    </div>
+    <figure style="margin:0">
+      <svg class="km" viewBox="0 0 420 270" role="img" aria-label="Schematic of two curves: people without early REM sleep behavior disorder stay free of cognitive impairment longer than people with it">
+        <path class="ax" d="M48 24 V218 H404"/>
+        <path d="M48 40 H110 V48 H170 V60 H230 V70 H290 V84 H350 V94 H404" fill="none" stroke="#5FB6D8" stroke-width="4"/>
+        <path d="M48 40 H90 V62 H140 V88 H190 V112 H240 V136 H300 V158 H350 V176 H404" fill="none" stroke="#FF6B6B" stroke-width="4"/>
+        <text x="404" y="122" text-anchor="end">No early RBD</text>
+        <text x="404" y="204" text-anchor="end">Probable RBD early</text>
+        <text x="226" y="252" text-anchor="middle">Years from diagnosis</text>
+        <text x="18" y="121" text-anchor="middle" transform="rotate(-90 18 121)">Free of cognitive impairment</text>
+      </svg>
+      <figcaption class="note" style="margin-top:8px">Schematic for illustration, not study data.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ NEWS + PAPERS ============ -->
+<style>
+.split { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: clamp(28px, 5vw, 72px); }
+.split h2 { font-size: clamp(26px, 2.8vw, 34px); }
+.more { display: inline-block; margin-top: 18px; font: 600 16px var(--head); }
+@media (max-width: 860px) { .split { grid-template-columns: 1fr; } }
+</style>
+<section class="band">
+  <div class="wrap split">
+    <div>
+      <h2>Lab news</h2>
+      <ul class="newslist" id="news" data-n="5"></ul>
+    </div>
+    <div>
+      <h2>Recent papers</h2>
+      <ol class="publist" data-papers="latest" data-n="3"></ol>
+      <a class="more" href="publications.html">See all papers</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHERE WE WORK ============ -->
+<style>
+.places { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 20px; margin-top: 28px; }
+.place { padding: 24px; border-radius: 18px; background: var(--bg); text-decoration: none; color: var(--ink); display: grid; gap: 6px; }
+.place:hover { color: var(--ink); background: var(--soft); }
+.place b { font: 700 19px/1.25 var(--head); }
+.place span { color: var(--muted); font-size: 16px; }
+.place i { display: block; width: 14px; height: 14px; border-radius: 50%; margin-bottom: 6px; }
+@media (max-width: 760px) { .places { grid-template-columns: 1fr; } }
+</style>
+<section class="band paper">
+  <div class="wrap">
+    <h2>Where we work</h2>
+    <div class="places">
+      <a class="place" href="campus.html#uf"><i style="background:var(--blue)"></i><b>University of Florida</b><span>College of Medicine, Department of Neurology, Movement Disorders Division</span></a>
+      <a class="place" href="campus.html#fixel"><i style="background:var(--cyan)"></i><b>Norman Fixel Institute for Neurological Diseases</b><span>Where our patients are seen and our studies are run</span></a>
+      <a class="place" href="campus.html#mbi"><i style="background:var(--green)"></i><b>McKnight Brain Institute</b><span>Research MRI scanners and UF's neuroscience community</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ JOIN ============ -->
+<style>
+.cta { background: var(--yellow); color: var(--indigo); }
+.cta .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; }
+.cta h2 { margin: 0; max-width: 22ch; }
+.cta p { margin: 8px 0 0; font-size: 18px; }
+.cta .btn { background: var(--indigo); color: #F4F3EE; }
+.cta .btn:hover { background: #3A3D80; color: #F4F3EE; }
+</style>
+<section class="band cta">
+  <div class="wrap">
+    <div>
+      <h2>We are building the team</h2>
+      <p>Postdocs, students and research staff who want to work where neurology meets network science.</p>
+    </div>
+    <a class="btn" href="join.html">Ways to join</a>
+  </div>
+</section>
+
+<footer id="site-footer" class="site-foot"></footer>
+</body>
+</html>
